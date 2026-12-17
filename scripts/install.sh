@@ -37,4 +37,3 @@ sudo systemctl enable --now docker
 
 ### SCRIPTS
 # sh ./terminal.sh
-# sh ./personal.sh
